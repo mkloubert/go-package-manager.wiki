@@ -46,6 +46,7 @@ gpm [flags]
 * [gpm open](gpm_open.md)	 - Open resource
 * [gpm pack](gpm_pack.md)	 - Pack project
 * [gpm prompt](gpm_prompt.md)	 - AI prompt
+* [gpm publish](gpm_publish.md)	 - Publish version
 * [gpm pull](gpm_pull.md)	 - Pull from remotes
 * [gpm push](gpm_push.md)	 - Push to remotes
 * [gpm remove](gpm_remove.md)	 - Remove command
