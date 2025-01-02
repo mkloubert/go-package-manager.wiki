@@ -27,7 +27,7 @@ gpm [flags]
 
 * [gpm add](gpm_add.md)	 - Add command
 * [gpm build](gpm_build.md)	 - Runs build command
-* [gpm bump](gpm_bump.md)	 - Bump resource
+* [gpm bump](gpm_bump.md)	 - Bump version
 * [gpm chat](gpm_chat.md)	 - AI chat
 * [gpm checkout](gpm_checkout.md)	 - Checks out a git branch
 * [gpm completion](gpm_completion.md)	 - Generate the autocompletion script for the specified shell
