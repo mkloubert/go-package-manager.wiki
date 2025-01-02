@@ -13,8 +13,15 @@ gpm update [flags]
 ### Options
 
 ```
-  -h, --help         help for update
-      --no-cleanup   do not cleanup go.mod and go.sum
+      --force                   force self-update
+  -h, --help                    help for update
+      --no-cleanup              do not cleanup go.mod and go.sum
+      --no-version-print        do not print new version after successful update
+      --powershell              force execution of PowerShell script
+      --powershell-bin string   custom binary of the PowerShell
+      --self                    update this binary instead
+      --update-script string    custom URL to update script
+      --user-agent string       custom string for user agent
 ```
 
 ### Options inherited from parent commands
