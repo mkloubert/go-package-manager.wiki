@@ -7,7 +7,7 @@ Publish version
 Bumps the version of the current project and pushes it to all remote repositories.
 
 ```
-gpm publish [remotes] [flags]
+gpm publish [remotes or script args] [flags]
 ```
 
 ### Options
