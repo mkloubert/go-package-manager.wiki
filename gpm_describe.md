@@ -36,6 +36,7 @@ gpm describe [files] [flags]
       --ollama                 use Ollama
       --projects-file string   custom projects file
       --prompt string          custom (AI) prompt
+      --settings string        custom settings file
       --system-prompt string   custom (AI) system prompt
       --temperature float32    custom (AI) temperature (default -1)
   -v, --verbose                verbose output

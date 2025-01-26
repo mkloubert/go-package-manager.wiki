@@ -26,6 +26,7 @@ gpm [flags]
       --ollama                 use Ollama
       --projects-file string   custom projects file
       --prompt string          custom (AI) prompt
+      --settings string        custom settings file
       --system-prompt string   custom (AI) system prompt
       --temperature float32    custom (AI) temperature (default -1)
   -v, --verbose                verbose output
@@ -51,7 +52,7 @@ gpm [flags]
 * [gpm generate](gpm_generate.md)	 - Generate resource
 * [gpm guid](gpm_guid.md)	 - Generate UUID
 * [gpm import](gpm_import.md)	 - Import resource
-* [gpm init](gpm_init.md)	 - Init project or resource
+* [gpm init](gpm_init.md)	 - Init project
 * [gpm install](gpm_install.md)	 - Installs one or more modules
 * [gpm list](gpm_list.md)	 - List command
 * [gpm make](gpm_make.md)	 - Make project
